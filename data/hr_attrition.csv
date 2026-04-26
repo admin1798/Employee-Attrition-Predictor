@@ -1,0 +1,1001 @@
+Age,BusinessTravel,Department,DistanceFromHome,Education,JobSatisfaction,MonthlyIncome,OverTime,TotalWorkingYears,YearsAtCompany,MaritalStatus,WorkLifeBalance,Attrition
+58,Travel_Rarely,Research & Development,2,4,1,3990,Yes,26,19,Divorced,2,Yes
+48,Travel_Frequently,Research & Development,23,3,3,7596,No,12,12,Married,3,No
+34,Non-Travel,Research & Development,8,1,1,18374,No,32,18,Single,3,No
+27,Travel_Rarely,Research & Development,13,2,1,5775,No,4,6,Married,3,Yes
+40,Travel_Rarely,Research & Development,10,2,4,17706,No,25,8,Single,3,No
+58,Travel_Rarely,Research & Development,8,2,1,16645,No,12,18,Married,2,No
+38,Travel_Rarely,Sales,4,4,2,15668,No,26,12,Married,3,No
+42,Travel_Frequently,Research & Development,15,3,4,17960,Yes,13,7,Married,3,Yes
+30,Travel_Rarely,Sales,1,2,4,13357,No,23,17,Single,3,No
+30,Travel_Rarely,Research & Development,11,2,3,6435,No,2,1,Married,1,No
+43,Travel_Rarely,Research & Development,7,1,1,17804,No,29,17,Single,2,No
+55,Travel_Rarely,Research & Development,17,1,1,19429,No,34,17,Single,1,Yes
+59,Travel_Rarely,Sales,27,3,2,16626,No,13,10,Divorced,1,Yes
+43,Travel_Frequently,Human Resources,20,3,3,9951,No,11,0,Married,2,No
+22,Travel_Rarely,Research & Development,24,5,3,8449,No,27,13,Divorced,1,No
+41,Travel_Frequently,Sales,18,1,4,5199,Yes,28,15,Divorced,1,No
+21,Travel_Rarely,Sales,22,5,4,8768,No,16,10,Single,1,No
+43,Travel_Rarely,Sales,29,4,4,11130,Yes,39,0,Married,2,Yes
+49,Travel_Rarely,Sales,22,5,2,10633,No,20,6,Single,3,No
+57,Travel_Frequently,Human Resources,12,2,2,6225,Yes,22,15,Single,4,Yes
+21,Non-Travel,Research & Development,9,5,4,18980,No,19,13,Married,4,No
+40,Travel_Rarely,Research & Development,5,3,3,8054,No,10,14,Single,2,No
+52,Travel_Rarely,Research & Development,10,4,2,3505,No,33,13,Married,4,No
+31,Non-Travel,Sales,4,2,3,11053,No,9,10,Married,2,No
+41,Travel_Rarely,Research & Development,5,5,3,17749,No,9,15,Single,2,No
+44,Travel_Rarely,Sales,28,4,1,12832,Yes,5,18,Single,4,Yes
+46,Non-Travel,Research & Development,28,4,4,18344,No,35,16,Divorced,1,No
+47,Travel_Rarely,Research & Development,10,2,1,16783,No,23,5,Single,3,Yes
+35,Travel_Rarely,Research & Development,11,5,4,3551,Yes,11,10,Married,4,No
+34,Travel_Rarely,Research & Development,21,4,4,17154,No,22,16,Divorced,4,No
+22,Travel_Rarely,Sales,24,4,3,15799,No,26,8,Married,4,No
+56,Travel_Rarely,Sales,10,1,4,8852,No,36,17,Divorced,4,No
+26,Travel_Frequently,Sales,28,4,3,3449,Yes,5,16,Single,2,No
+40,Travel_Rarely,Research & Development,8,1,3,4659,No,0,11,Single,2,No
+28,Travel_Rarely,Sales,2,5,4,9509,Yes,5,4,Single,3,No
+58,Travel_Rarely,Research & Development,23,5,3,4721,Yes,21,10,Married,3,No
+37,Travel_Rarely,Research & Development,8,5,3,14444,No,23,3,Divorced,4,No
+23,Non-Travel,Research & Development,16,3,3,11637,No,24,3,Married,4,No
+44,Travel_Rarely,Sales,27,5,2,12490,No,14,2,Divorced,4,No
+33,Travel_Rarely,Sales,22,4,3,4925,Yes,25,16,Single,3,No
+28,Travel_Frequently,Research & Development,5,2,2,11824,No,7,6,Married,4,Yes
+45,Travel_Rarely,Research & Development,27,1,2,8240,No,23,3,Single,1,No
+21,Travel_Rarely,Research & Development,25,3,3,18896,No,37,12,Married,3,No
+39,Travel_Rarely,Sales,29,5,3,2215,No,5,11,Single,1,No
+47,Travel_Rarely,Human Resources,3,5,2,9299,Yes,34,0,Married,4,Yes
+26,Travel_Rarely,Research & Development,12,2,2,13523,No,0,18,Married,2,No
+27,Travel_Rarely,Research & Development,13,2,3,12364,No,35,19,Divorced,1,No
+54,Travel_Frequently,Research & Development,13,3,3,5153,Yes,11,17,Single,3,No
+33,Travel_Rarely,Sales,10,1,4,3706,Yes,37,10,Divorced,1,No
+36,Travel_Rarely,Research & Development,4,5,2,12298,Yes,10,19,Divorced,3,Yes
+55,Travel_Rarely,Research & Development,9,3,2,3567,Yes,11,2,Single,4,Yes
+59,Travel_Rarely,Sales,22,4,4,12400,No,38,16,Married,1,Yes
+23,Travel_Frequently,Human Resources,24,4,2,12345,No,6,11,Divorced,2,No
+21,Travel_Rarely,Research & Development,23,3,1,3128,Yes,10,9,Single,1,Yes
+25,Travel_Rarely,Research & Development,27,5,2,9867,Yes,35,7,Married,2,Yes
+23,Travel_Frequently,Sales,2,3,4,7583,No,30,14,Divorced,3,No
+48,Travel_Rarely,Sales,19,5,1,6897,No,32,4,Divorced,4,Yes
+37,Travel_Rarely,Research & Development,1,2,3,8001,No,12,3,Divorced,4,No
+45,Travel_Rarely,Research & Development,25,3,4,13113,No,17,19,Married,2,No
+53,Travel_Rarely,Sales,29,5,4,6567,No,23,18,Divorced,3,Yes
+29,Travel_Frequently,Research & Development,7,3,3,11271,Yes,8,3,Married,4,No
+55,Travel_Rarely,Research & Development,17,3,4,16348,Yes,30,14,Divorced,3,No
+33,Travel_Rarely,Sales,3,5,2,13703,No,9,16,Single,2,No
+50,Travel_Rarely,Research & Development,20,5,3,15329,No,1,11,Divorced,2,No
+34,Travel_Frequently,Sales,20,1,4,4741,No,37,2,Single,1,No
+27,Travel_Rarely,Human Resources,21,3,3,8256,No,14,9,Single,4,No
+33,Travel_Frequently,Research & Development,3,4,3,2228,No,2,14,Single,4,No
+42,Travel_Rarely,Sales,3,3,3,18678,Yes,30,9,Married,1,Yes
+59,Travel_Frequently,Research & Development,17,3,1,6284,No,5,17,Single,2,No
+40,Non-Travel,Research & Development,7,5,4,15264,Yes,2,0,Divorced,2,Yes
+35,Travel_Frequently,Research & Development,27,3,1,15390,Yes,10,2,Married,2,Yes
+37,Travel_Frequently,Research & Development,26,3,4,2918,No,14,11,Single,2,No
+43,Travel_Rarely,Research & Development,14,4,2,13445,No,27,0,Married,3,No
+45,Travel_Rarely,Sales,17,5,2,2498,No,9,2,Married,4,No
+44,Travel_Rarely,Sales,18,3,2,4809,No,37,2,Married,4,No
+48,Travel_Rarely,Sales,13,2,4,6961,Yes,6,4,Divorced,2,Yes
+34,Travel_Rarely,Research & Development,20,1,3,11017,Yes,14,18,Single,2,Yes
+20,Travel_Rarely,Research & Development,29,4,3,5779,No,17,0,Married,2,No
+44,Travel_Rarely,Research & Development,20,3,1,12050,No,17,3,Married,4,No
+26,Travel_Rarely,Sales,21,2,1,4118,No,23,3,Married,4,No
+28,Travel_Frequently,Research & Development,27,3,2,8391,No,1,16,Single,2,No
+43,Travel_Rarely,Research & Development,18,3,1,2145,No,39,13,Married,3,Yes
+20,Travel_Frequently,Research & Development,4,5,4,15929,No,19,17,Married,1,No
+27,Travel_Frequently,Research & Development,1,5,4,16917,Yes,33,0,Divorced,1,No
+43,Non-Travel,Sales,18,5,1,6565,No,25,15,Single,1,Yes
+30,Travel_Rarely,Sales,1,2,1,18576,No,6,2,Divorced,4,No
+36,Travel_Frequently,Research & Development,26,3,1,8637,Yes,37,8,Single,4,No
+27,Non-Travel,Research & Development,26,1,1,10243,No,29,3,Single,1,No
+54,Non-Travel,Research & Development,13,4,2,4410,No,4,4,Single,1,No
+54,Travel_Rarely,Research & Development,20,5,2,3820,No,10,10,Divorced,3,No
+52,Travel_Rarely,Research & Development,20,5,1,4521,Yes,0,8,Divorced,4,Yes
+24,Travel_Rarely,Research & Development,23,3,4,7882,No,33,2,Divorced,4,No
+58,Travel_Rarely,Research & Development,10,3,2,3867,Yes,0,5,Divorced,1,No
+47,Travel_Rarely,Research & Development,27,2,4,9465,No,18,10,Married,3,No
+26,Travel_Frequently,Research & Development,11,2,3,13461,Yes,1,8,Married,3,Yes
+28,Travel_Frequently,Research & Development,9,5,4,8103,Yes,20,14,Married,1,No
+27,Travel_Rarely,Research & Development,9,3,1,14197,No,19,2,Single,1,No
+31,Travel_Frequently,Research & Development,5,1,3,17424,No,22,0,Married,4,No
+53,Travel_Rarely,Research & Development,26,4,2,18053,Yes,20,19,Single,1,Yes
+52,Travel_Frequently,Sales,1,3,2,2240,Yes,23,18,Divorced,2,Yes
+42,Non-Travel,Research & Development,17,3,3,6631,No,3,13,Single,3,No
+43,Travel_Rarely,Research & Development,22,2,4,11599,No,11,16,Single,1,No
+56,Travel_Rarely,Research & Development,2,4,2,13694,No,21,13,Married,2,No
+54,Travel_Frequently,Research & Development,24,5,1,7077,Yes,19,16,Divorced,3,Yes
+59,Travel_Rarely,Research & Development,13,3,3,5768,No,17,13,Divorced,2,No
+41,Travel_Rarely,Research & Development,9,5,1,11142,Yes,0,11,Married,2,Yes
+46,Travel_Frequently,Research & Development,29,3,3,9995,Yes,29,15,Divorced,1,Yes
+54,Travel_Rarely,Sales,4,5,2,15276,No,32,0,Divorced,3,No
+20,Travel_Frequently,Research & Development,5,4,4,14746,No,23,12,Divorced,2,No
+54,Travel_Rarely,Research & Development,11,2,3,13475,No,13,5,Married,4,No
+56,Travel_Frequently,Research & Development,24,4,3,8568,No,35,16,Divorced,3,No
+33,Travel_Rarely,Sales,19,1,1,4601,No,4,11,Single,4,No
+22,Non-Travel,Sales,21,2,2,8080,No,10,18,Single,1,No
+20,Travel_Frequently,Research & Development,3,4,1,15854,No,23,5,Divorced,4,No
+24,Travel_Rarely,Sales,12,1,2,4159,Yes,30,6,Married,3,Yes
+45,Travel_Rarely,Sales,26,3,1,10313,Yes,12,0,Married,2,No
+33,Non-Travel,Sales,19,3,3,6368,No,15,0,Married,2,No
+58,Travel_Rarely,Sales,19,5,1,3317,No,23,4,Divorced,3,Yes
+46,Travel_Rarely,Sales,13,2,4,15272,Yes,12,5,Divorced,2,No
+28,Travel_Rarely,Research & Development,28,3,2,3230,No,23,15,Single,4,Yes
+34,Travel_Rarely,Research & Development,7,2,2,19517,Yes,25,15,Married,2,Yes
+34,Travel_Frequently,Research & Development,15,3,3,3301,No,1,13,Single,2,No
+45,Travel_Rarely,Research & Development,23,5,2,17927,Yes,15,0,Single,4,Yes
+32,Travel_Rarely,Research & Development,7,4,4,3910,No,37,12,Married,4,No
+51,Travel_Rarely,Sales,26,5,1,16904,No,0,19,Divorced,4,No
+58,Travel_Rarely,Sales,8,1,3,10107,Yes,10,9,Divorced,1,No
+51,Travel_Rarely,Research & Development,5,3,4,4757,No,34,9,Single,4,No
+23,Travel_Rarely,Sales,21,1,2,8464,No,28,8,Single,4,Yes
+49,Non-Travel,Research & Development,14,1,2,18562,No,36,12,Single,1,Yes
+56,Travel_Rarely,Research & Development,4,2,4,11088,No,16,2,Single,2,No
+42,Travel_Rarely,Research & Development,23,3,1,17124,No,38,17,Married,4,Yes
+58,Travel_Frequently,Sales,10,1,1,16260,Yes,27,19,Single,3,No
+34,Travel_Rarely,Research & Development,20,4,3,11743,No,28,1,Single,4,No
+48,Travel_Frequently,Research & Development,15,1,2,10683,Yes,2,16,Divorced,4,No
+55,Travel_Rarely,Sales,18,4,4,2060,Yes,9,18,Divorced,1,No
+32,Travel_Rarely,Research & Development,20,2,1,11269,Yes,13,12,Divorced,3,No
+51,Travel_Rarely,Research & Development,13,1,3,4895,No,11,12,Married,2,Yes
+26,Travel_Rarely,Human Resources,29,5,2,17323,No,29,0,Married,2,No
+41,Travel_Frequently,Sales,8,2,2,14352,Yes,31,1,Divorced,3,No
+47,Travel_Rarely,Research & Development,9,4,3,13875,Yes,31,0,Divorced,4,Yes
+21,Travel_Rarely,Research & Development,16,2,3,18969,No,31,4,Single,1,No
+25,Travel_Rarely,Research & Development,19,1,1,7823,Yes,25,2,Single,3,No
+47,Travel_Rarely,Sales,16,3,4,13962,Yes,0,6,Married,3,No
+47,Travel_Frequently,Research & Development,7,3,2,2534,Yes,1,12,Married,2,Yes
+39,Travel_Rarely,Sales,14,4,4,6011,No,16,17,Single,1,No
+49,Travel_Rarely,Research & Development,28,4,2,4155,No,29,6,Divorced,3,No
+30,Travel_Rarely,Sales,14,3,2,8957,No,38,0,Single,1,No
+47,Travel_Rarely,Research & Development,25,4,4,11196,No,6,4,Married,4,Yes
+44,Travel_Frequently,Research & Development,27,2,3,12691,No,26,16,Married,2,No
+58,Travel_Rarely,Research & Development,4,5,1,15327,No,8,7,Single,4,No
+52,Travel_Frequently,Sales,26,5,2,4706,No,21,14,Single,1,No
+20,Travel_Rarely,Sales,15,2,3,2001,No,33,19,Single,4,No
+46,Travel_Rarely,Research & Development,3,5,2,11225,Yes,0,3,Married,2,Yes
+32,Non-Travel,Research & Development,5,1,1,19488,Yes,8,1,Divorced,1,No
+22,Travel_Rarely,Sales,1,2,2,16820,No,19,4,Single,3,No
+58,Travel_Rarely,Research & Development,3,4,1,12891,No,18,0,Married,4,No
+25,Travel_Frequently,Human Resources,15,2,1,3861,No,35,4,Married,2,Yes
+27,Travel_Rarely,Research & Development,24,3,2,7269,No,39,5,Married,3,No
+46,Travel_Frequently,Research & Development,27,4,2,13112,No,3,1,Single,2,No
+28,Travel_Rarely,Human Resources,8,3,1,17699,Yes,8,0,Single,1,No
+56,Non-Travel,Sales,29,4,3,10320,No,21,3,Divorced,1,No
+52,Travel_Frequently,Research & Development,4,5,4,18821,No,17,6,Married,4,No
+43,Travel_Rarely,Human Resources,2,2,1,12740,No,11,0,Single,2,No
+34,Non-Travel,Sales,29,1,2,5129,No,38,0,Married,2,No
+51,Travel_Rarely,Research & Development,24,4,2,19285,No,8,7,Married,2,No
+51,Non-Travel,Research & Development,24,4,3,16380,Yes,5,19,Divorced,1,No
+43,Travel_Rarely,Research & Development,10,3,4,13360,No,18,15,Single,4,No
+31,Travel_Rarely,Research & Development,4,5,1,7398,Yes,6,12,Single,2,No
+58,Travel_Rarely,Research & Development,3,3,1,7529,No,15,17,Married,2,Yes
+21,Travel_Rarely,Research & Development,2,3,4,5918,No,4,19,Married,3,No
+22,Travel_Rarely,Sales,25,5,1,19451,No,15,9,Divorced,2,No
+56,Travel_Frequently,Research & Development,17,1,4,18410,No,0,11,Divorced,4,No
+36,Travel_Frequently,Sales,23,3,2,8937,No,36,0,Divorced,3,No
+21,Non-Travel,Research & Development,21,3,4,9118,No,38,9,Divorced,3,No
+21,Travel_Rarely,Research & Development,24,4,1,18931,No,18,8,Divorced,3,Yes
+47,Travel_Rarely,Research & Development,20,5,4,12860,No,36,2,Divorced,1,No
+42,Travel_Rarely,Research & Development,23,2,3,7338,No,16,18,Married,3,No
+56,Travel_Rarely,Research & Development,13,1,2,14472,No,25,8,Divorced,2,No
+51,Travel_Rarely,Research & Development,5,1,2,5140,Yes,21,9,Married,1,No
+52,Travel_Rarely,Research & Development,21,5,4,9996,No,7,18,Married,1,Yes
+20,Travel_Frequently,Sales,9,4,1,17489,No,32,15,Single,1,No
+38,Travel_Rarely,Research & Development,25,4,3,19974,Yes,1,17,Married,1,No
+21,Travel_Rarely,Research & Development,29,5,2,16201,Yes,29,13,Married,1,Yes
+45,Travel_Rarely,Research & Development,25,4,2,9776,Yes,19,2,Divorced,1,No
+51,Travel_Rarely,Sales,28,1,1,6943,No,17,1,Married,1,Yes
+25,Travel_Rarely,Sales,22,1,1,14886,No,9,0,Divorced,3,Yes
+51,Non-Travel,Sales,6,2,3,10997,No,23,17,Divorced,4,No
+23,Travel_Rarely,Sales,5,5,4,9798,Yes,3,8,Divorced,2,No
+30,Travel_Rarely,Research & Development,25,3,1,19741,No,36,12,Single,2,No
+36,Travel_Rarely,Research & Development,10,3,4,10092,Yes,3,1,Divorced,3,No
+57,Travel_Frequently,Research & Development,8,2,3,5225,No,12,6,Married,3,No
+43,Non-Travel,Sales,7,2,4,13810,No,24,15,Divorced,1,No
+24,Travel_Frequently,Sales,7,4,2,16914,Yes,12,18,Divorced,4,No
+53,Travel_Rarely,Sales,6,2,4,4460,No,17,14,Divorced,1,Yes
+25,Travel_Rarely,Sales,21,2,3,10737,Yes,23,10,Single,3,No
+41,Travel_Rarely,Sales,29,3,3,15920,No,1,0,Married,1,No
+30,Non-Travel,Sales,20,4,3,12754,No,32,6,Single,2,No
+35,Travel_Frequently,Research & Development,3,2,4,12833,No,18,19,Married,2,No
+52,Travel_Rarely,Human Resources,19,2,2,5114,Yes,8,7,Single,1,No
+28,Travel_Frequently,Research & Development,22,4,1,19000,Yes,27,9,Married,4,No
+25,Travel_Frequently,Research & Development,15,5,2,17360,No,34,4,Single,1,No
+35,Travel_Rarely,Research & Development,4,4,4,19587,Yes,38,8,Divorced,1,Yes
+48,Non-Travel,Sales,28,3,4,11951,No,9,0,Single,4,No
+22,Non-Travel,Sales,12,5,1,4565,No,0,1,Single,4,No
+39,Travel_Rarely,Research & Development,6,1,4,5174,Yes,20,18,Divorced,4,No
+55,Travel_Rarely,Sales,19,4,3,4630,Yes,8,13,Divorced,2,Yes
+38,Travel_Rarely,Research & Development,4,3,3,5161,No,14,19,Married,1,No
+45,Travel_Rarely,Research & Development,15,5,3,6321,No,34,9,Married,3,No
+22,Travel_Rarely,Research & Development,9,4,3,15204,No,4,8,Married,4,No
+38,Travel_Rarely,Research & Development,5,2,3,9099,No,21,9,Single,4,No
+39,Non-Travel,Research & Development,13,4,4,13360,No,22,5,Married,1,No
+51,Travel_Rarely,Sales,23,1,1,12313,Yes,6,16,Single,3,Yes
+26,Travel_Rarely,Sales,26,4,1,15502,No,22,5,Single,1,No
+52,Travel_Rarely,Research & Development,18,5,3,7801,No,24,3,Married,1,No
+59,Travel_Rarely,Research & Development,5,5,4,16130,Yes,26,19,Married,4,Yes
+58,Travel_Frequently,Sales,25,4,2,16271,Yes,5,2,Single,4,No
+37,Travel_Rarely,Research & Development,16,5,2,18075,Yes,33,18,Divorced,2,No
+59,Travel_Rarely,Research & Development,27,2,4,6151,Yes,8,17,Divorced,3,No
+20,Travel_Rarely,Research & Development,19,4,3,10911,No,32,3,Single,3,No
+30,Travel_Frequently,Research & Development,14,2,1,14861,No,5,7,Married,4,No
+47,Travel_Frequently,Research & Development,25,2,4,2666,Yes,36,16,Single,4,No
+44,Travel_Rarely,Research & Development,16,3,2,18667,No,30,4,Single,4,Yes
+42,Travel_Rarely,Human Resources,27,4,2,7840,No,33,12,Married,3,No
+50,Travel_Rarely,Sales,15,5,2,5565,No,28,0,Divorced,2,No
+49,Travel_Rarely,Research & Development,22,2,3,12426,No,13,12,Single,3,No
+54,Travel_Rarely,Sales,4,3,2,19849,Yes,35,3,Divorced,4,Yes
+26,Travel_Rarely,Research & Development,7,4,4,9366,No,35,13,Divorced,4,No
+35,Travel_Rarely,Research & Development,16,4,4,17630,No,14,2,Married,2,No
+45,Travel_Rarely,Research & Development,24,1,2,9382,Yes,7,4,Single,1,Yes
+21,Travel_Frequently,Human Resources,22,1,4,18149,Yes,25,6,Single,1,No
+20,Travel_Rarely,Sales,21,2,2,17871,Yes,35,0,Divorced,3,Yes
+31,Travel_Rarely,Sales,22,1,2,15273,Yes,20,11,Divorced,1,No
+24,Travel_Rarely,Research & Development,21,2,1,2992,No,27,10,Married,1,No
+56,Travel_Rarely,Research & Development,8,5,3,8858,No,3,7,Divorced,3,No
+51,Travel_Frequently,Sales,17,2,3,4121,No,15,5,Married,4,No
+28,Travel_Rarely,Research & Development,16,1,1,14388,No,21,1,Single,1,Yes
+54,Travel_Rarely,Research & Development,27,5,1,6136,No,11,18,Married,4,No
+38,Travel_Frequently,Human Resources,23,1,3,18727,No,15,19,Divorced,3,No
+35,Travel_Rarely,Sales,10,2,2,14653,No,39,19,Single,4,No
+22,Travel_Rarely,Research & Development,10,3,2,17479,Yes,37,13,Married,4,Yes
+39,Travel_Frequently,Research & Development,27,4,3,6823,No,36,0,Single,3,Yes
+43,Travel_Rarely,Research & Development,2,1,2,6920,No,28,9,Married,4,No
+52,Travel_Rarely,Research & Development,9,2,1,7471,Yes,17,15,Divorced,1,No
+43,Non-Travel,Research & Development,17,5,2,19272,No,9,3,Divorced,1,No
+30,Travel_Rarely,Sales,11,1,2,11533,No,38,10,Single,1,Yes
+27,Travel_Rarely,Research & Development,10,1,4,9127,No,17,15,Single,1,No
+55,Travel_Rarely,Research & Development,22,4,4,5720,No,0,19,Single,4,No
+57,Non-Travel,Sales,25,2,4,17696,No,38,0,Married,1,No
+59,Travel_Rarely,Research & Development,17,3,2,3364,No,20,15,Divorced,4,Yes
+39,Travel_Rarely,Sales,4,5,3,4708,No,0,18,Single,2,No
+54,Travel_Rarely,Sales,16,2,1,14982,No,14,8,Single,4,No
+44,Travel_Rarely,Research & Development,20,5,2,19308,No,3,8,Single,1,Yes
+54,Travel_Rarely,Research & Development,15,1,3,2151,No,19,8,Married,2,No
+44,Travel_Rarely,Research & Development,25,4,2,19296,No,9,16,Single,3,No
+48,Travel_Rarely,Sales,27,4,1,4321,No,22,11,Single,4,Yes
+37,Travel_Rarely,Research & Development,21,3,2,15865,No,33,12,Married,1,Yes
+37,Travel_Rarely,Sales,5,4,1,2495,Yes,32,7,Married,1,No
+21,Travel_Rarely,Research & Development,6,1,2,13987,Yes,33,15,Single,1,Yes
+54,Travel_Rarely,Human Resources,17,3,1,4148,Yes,38,17,Single,3,Yes
+35,Travel_Rarely,Research & Development,1,2,2,2556,No,9,0,Married,2,Yes
+55,Travel_Frequently,Research & Development,25,4,1,15393,Yes,19,0,Divorced,2,Yes
+52,Travel_Rarely,Research & Development,19,3,4,3552,Yes,0,11,Married,1,Yes
+23,Travel_Rarely,Research & Development,4,1,2,5085,No,12,5,Divorced,4,Yes
+52,Travel_Rarely,Research & Development,17,5,2,2156,No,0,8,Single,1,No
+33,Travel_Frequently,Research & Development,9,5,3,10926,No,4,4,Single,1,No
+40,Travel_Frequently,Research & Development,24,1,3,9162,Yes,15,15,Divorced,4,Yes
+39,Travel_Rarely,Sales,2,1,1,10055,No,14,17,Married,1,No
+27,Travel_Rarely,Sales,8,5,2,6654,No,27,16,Single,3,No
+26,Non-Travel,Research & Development,15,3,1,13468,No,30,17,Divorced,1,No
+22,Travel_Rarely,Sales,7,5,4,2154,No,22,0,Married,3,No
+36,Travel_Rarely,Sales,27,1,3,9950,No,16,18,Divorced,1,No
+52,Travel_Rarely,Research & Development,6,4,1,17323,Yes,33,7,Married,2,No
+31,Travel_Rarely,Research & Development,1,2,1,19380,Yes,12,2,Married,4,Yes
+41,Non-Travel,Research & Development,15,4,3,6626,Yes,13,4,Married,2,Yes
+41,Travel_Frequently,Research & Development,23,4,2,16259,No,10,7,Married,1,No
+49,Travel_Rarely,Research & Development,26,1,1,16873,No,27,18,Divorced,1,No
+57,Travel_Rarely,Sales,7,5,3,15016,No,31,17,Divorced,3,No
+57,Non-Travel,Research & Development,29,3,2,11369,Yes,34,17,Divorced,1,No
+27,Travel_Frequently,Sales,25,4,4,2153,No,30,0,Divorced,1,No
+46,Travel_Rarely,Research & Development,17,5,3,9853,No,16,14,Divorced,1,No
+46,Non-Travel,Research & Development,2,3,1,14379,No,8,17,Married,2,Yes
+53,Non-Travel,Research & Development,27,4,4,17792,No,9,6,Single,3,No
+40,Travel_Frequently,Research & Development,9,3,2,7599,Yes,7,15,Single,2,Yes
+49,Travel_Rarely,Research & Development,29,5,2,16785,No,20,15,Divorced,3,Yes
+52,Travel_Rarely,Sales,9,2,3,13049,No,12,14,Divorced,2,Yes
+47,Travel_Frequently,Research & Development,13,5,3,2786,Yes,4,5,Single,1,No
+52,Travel_Rarely,Sales,6,1,3,6368,Yes,5,8,Married,2,No
+24,Travel_Frequently,Sales,6,3,2,16923,No,29,6,Divorced,2,Yes
+38,Travel_Rarely,Sales,20,2,4,6272,No,30,13,Married,3,No
+23,Travel_Rarely,Research & Development,20,3,2,7994,No,16,10,Single,3,No
+54,Travel_Rarely,Research & Development,21,3,1,9011,Yes,10,15,Single,2,Yes
+36,Travel_Rarely,Sales,3,4,2,16086,No,19,5,Divorced,3,No
+47,Non-Travel,Research & Development,17,1,1,11261,No,8,15,Married,3,No
+49,Travel_Frequently,Research & Development,17,3,4,9011,No,1,19,Divorced,3,No
+48,Travel_Frequently,Sales,12,5,3,3212,No,36,15,Single,4,No
+25,Travel_Rarely,Research & Development,16,5,3,16141,Yes,0,11,Married,3,No
+54,Travel_Rarely,Research & Development,15,4,2,11344,No,3,16,Divorced,4,No
+56,Travel_Rarely,Research & Development,13,1,3,8704,No,35,4,Divorced,4,No
+43,Travel_Rarely,Research & Development,23,1,4,17896,No,24,12,Divorced,3,No
+48,Travel_Rarely,Sales,1,5,3,2143,No,2,7,Single,2,No
+50,Travel_Rarely,Research & Development,17,2,2,12681,No,8,4,Divorced,3,No
+54,Travel_Rarely,Research & Development,3,4,4,9367,No,21,11,Married,1,No
+52,Travel_Rarely,Research & Development,26,4,1,5228,No,22,8,Divorced,2,No
+40,Non-Travel,Sales,15,5,2,6582,No,11,2,Single,4,No
+51,Travel_Frequently,Research & Development,4,5,1,15147,No,9,2,Divorced,4,No
+42,Travel_Rarely,Research & Development,4,2,4,13397,No,33,0,Single,2,No
+52,Travel_Rarely,Sales,18,2,2,8031,No,9,17,Single,2,No
+22,Travel_Frequently,Research & Development,17,1,2,6243,No,29,11,Married,3,No
+37,Travel_Rarely,Research & Development,19,4,4,15647,Yes,21,8,Married,4,Yes
+44,Travel_Frequently,Research & Development,11,4,3,13496,No,5,8,Divorced,1,No
+50,Travel_Frequently,Research & Development,20,5,2,11549,Yes,1,17,Single,3,Yes
+22,Travel_Rarely,Research & Development,3,1,2,17146,No,29,17,Single,2,No
+59,Travel_Rarely,Human Resources,8,4,1,6185,No,1,6,Married,4,No
+43,Travel_Rarely,Research & Development,14,1,3,14486,No,31,3,Married,2,No
+51,Travel_Rarely,Sales,26,1,1,9328,No,15,12,Divorced,2,No
+41,Travel_Rarely,Research & Development,1,5,1,18684,No,11,16,Single,2,No
+42,Travel_Frequently,Research & Development,14,1,3,19107,No,0,1,Married,3,No
+21,Travel_Rarely,Human Resources,2,2,3,5010,Yes,7,13,Divorced,1,No
+46,Travel_Rarely,Research & Development,29,2,4,7555,No,12,2,Single,1,No
+21,Non-Travel,Sales,23,3,3,2067,Yes,14,4,Single,4,Yes
+45,Travel_Frequently,Research & Development,4,5,2,14185,No,7,13,Married,2,No
+36,Travel_Rarely,Research & Development,24,3,3,3537,No,9,2,Divorced,1,Yes
+59,Travel_Rarely,Human Resources,27,2,4,18781,No,4,6,Married,2,No
+52,Travel_Rarely,Human Resources,29,3,4,13549,Yes,18,17,Divorced,4,No
+28,Travel_Rarely,Research & Development,19,5,4,7680,Yes,37,12,Single,2,No
+58,Travel_Rarely,Sales,6,5,3,10747,No,10,9,Divorced,1,No
+48,Travel_Rarely,Research & Development,25,1,3,17116,No,19,12,Divorced,2,No
+45,Non-Travel,Sales,1,4,1,4941,No,19,15,Divorced,1,No
+54,Travel_Rarely,Sales,17,1,1,12849,No,20,8,Divorced,4,No
+44,Travel_Frequently,Research & Development,8,5,2,9067,No,17,1,Divorced,2,Yes
+43,Non-Travel,Sales,19,2,1,12151,Yes,9,4,Married,1,No
+32,Travel_Rarely,Research & Development,21,2,2,19985,No,33,16,Divorced,4,Yes
+26,Travel_Frequently,Human Resources,1,1,4,19864,No,25,3,Divorced,2,Yes
+55,Travel_Rarely,Research & Development,5,5,1,17126,Yes,29,16,Single,4,Yes
+39,Non-Travel,Sales,27,2,3,17613,No,8,8,Divorced,1,No
+20,Travel_Rarely,Research & Development,16,5,1,8447,Yes,30,19,Single,2,No
+27,Travel_Rarely,Sales,6,2,2,7499,No,3,1,Married,2,No
+35,Travel_Rarely,Research & Development,8,5,1,8273,Yes,5,17,Married,2,Yes
+33,Travel_Frequently,Human Resources,13,3,4,3299,No,13,10,Divorced,4,No
+31,Travel_Frequently,Research & Development,16,5,3,8701,Yes,3,12,Married,4,No
+42,Travel_Rarely,Research & Development,3,5,2,6994,No,25,7,Divorced,1,No
+34,Travel_Frequently,Research & Development,19,1,3,17627,No,38,0,Married,3,No
+47,Travel_Rarely,Sales,12,3,3,9489,No,16,16,Divorced,2,No
+53,Travel_Rarely,Research & Development,16,4,2,10269,No,18,11,Divorced,2,No
+21,Travel_Rarely,Research & Development,27,1,3,4831,No,5,3,Single,1,No
+51,Travel_Rarely,Research & Development,11,4,3,13602,Yes,28,12,Single,2,Yes
+42,Travel_Rarely,Sales,10,2,1,13819,No,10,8,Single,4,No
+41,Non-Travel,Sales,25,4,3,19916,Yes,15,6,Single,4,No
+44,Travel_Rarely,Sales,20,5,3,3996,No,29,4,Divorced,2,No
+41,Travel_Rarely,Research & Development,4,4,3,13619,No,24,4,Married,2,No
+41,Travel_Rarely,Research & Development,12,1,3,18661,No,39,16,Divorced,4,No
+25,Travel_Frequently,Research & Development,23,1,2,5089,No,10,8,Single,2,No
+34,Non-Travel,Research & Development,2,4,4,2523,Yes,6,5,Single,4,No
+56,Travel_Rarely,Sales,24,1,1,14410,Yes,25,18,Married,3,No
+52,Travel_Frequently,Research & Development,22,1,3,17732,Yes,21,15,Single,3,No
+27,Travel_Rarely,Research & Development,19,4,3,10167,No,24,1,Divorced,2,No
+24,Travel_Frequently,Research & Development,25,3,2,7190,Yes,18,9,Divorced,2,Yes
+58,Travel_Rarely,Research & Development,5,3,4,6575,Yes,30,15,Divorced,2,Yes
+23,Non-Travel,Research & Development,8,2,3,9727,No,25,4,Divorced,4,No
+25,Travel_Rarely,Research & Development,7,1,2,17378,No,35,14,Divorced,3,Yes
+51,Travel_Rarely,Sales,14,4,1,3797,No,22,12,Married,3,No
+49,Travel_Frequently,Sales,24,1,1,4131,No,12,12,Divorced,1,Yes
+54,Travel_Rarely,Research & Development,23,5,3,16900,Yes,24,12,Single,1,No
+59,Travel_Rarely,Sales,3,1,3,19199,No,1,14,Single,2,No
+35,Travel_Rarely,Research & Development,18,1,4,13332,No,1,13,Single,4,No
+32,Travel_Rarely,Sales,16,3,4,8666,Yes,15,7,Single,2,Yes
+49,Travel_Rarely,Research & Development,23,4,3,18526,Yes,8,10,Married,3,No
+38,Travel_Rarely,Sales,19,1,2,14479,No,27,17,Single,2,No
+36,Travel_Rarely,Research & Development,19,3,4,3410,No,12,3,Married,2,No
+38,Travel_Rarely,Human Resources,18,2,3,14665,Yes,34,9,Single,3,Yes
+47,Travel_Frequently,Sales,20,3,4,2534,No,12,0,Married,3,No
+45,Travel_Rarely,Sales,16,3,3,5364,No,30,4,Married,3,No
+56,Travel_Rarely,Research & Development,8,3,1,19416,No,20,12,Married,3,No
+45,Travel_Rarely,Research & Development,28,1,3,5342,No,31,0,Single,1,No
+42,Travel_Rarely,Sales,1,1,1,15465,No,33,7,Married,4,Yes
+28,Travel_Frequently,Research & Development,17,2,4,6500,No,7,2,Divorced,4,No
+31,Travel_Rarely,Sales,12,5,3,3172,No,1,2,Divorced,3,No
+20,Travel_Rarely,Research & Development,21,5,4,10007,No,37,6,Single,4,No
+20,Travel_Frequently,Research & Development,11,5,1,3641,No,31,3,Divorced,4,Yes
+53,Travel_Frequently,Research & Development,5,2,3,18855,No,39,2,Divorced,4,No
+51,Travel_Rarely,Research & Development,27,5,4,10738,No,27,14,Divorced,4,Yes
+44,Travel_Frequently,Sales,12,5,1,6726,No,36,7,Single,3,No
+59,Non-Travel,Research & Development,17,3,4,13789,Yes,0,2,Single,2,No
+20,Travel_Rarely,Sales,6,1,2,13017,No,9,6,Divorced,2,No
+35,Travel_Frequently,Research & Development,1,1,1,2363,No,3,17,Single,2,No
+58,Travel_Frequently,Research & Development,5,3,1,12358,No,34,10,Married,1,Yes
+24,Travel_Rarely,Research & Development,25,3,1,5309,Yes,9,10,Divorced,4,Yes
+41,Travel_Rarely,Sales,28,3,3,18929,No,10,16,Single,3,No
+48,Travel_Rarely,Sales,14,1,3,5240,No,13,5,Single,3,No
+22,Travel_Frequently,Research & Development,5,5,3,8665,Yes,37,7,Divorced,1,Yes
+31,Non-Travel,Research & Development,22,3,2,14921,No,11,0,Single,3,No
+45,Travel_Rarely,Sales,24,2,2,3936,Yes,16,9,Divorced,2,No
+35,Travel_Rarely,Research & Development,27,3,1,15968,Yes,15,18,Single,1,Yes
+56,Travel_Rarely,Sales,1,4,2,13197,No,34,2,Married,3,Yes
+41,Travel_Rarely,Research & Development,18,3,4,13998,No,1,3,Divorced,1,No
+48,Travel_Rarely,Research & Development,16,1,1,2882,No,10,10,Married,1,No
+33,Travel_Rarely,Research & Development,9,3,1,8923,Yes,2,14,Divorced,3,Yes
+47,Travel_Frequently,Sales,19,4,4,15708,No,28,0,Single,2,No
+24,Travel_Rarely,Research & Development,22,2,1,7204,Yes,17,8,Married,3,Yes
+49,Travel_Frequently,Sales,5,5,2,9288,Yes,19,10,Single,4,Yes
+24,Travel_Rarely,Human Resources,27,3,3,5203,Yes,13,18,Divorced,4,No
+31,Travel_Rarely,Sales,2,4,4,4244,No,33,12,Divorced,3,No
+35,Travel_Rarely,Research & Development,15,4,2,2018,No,30,15,Divorced,2,No
+45,Travel_Rarely,Human Resources,7,2,4,19025,No,39,3,Divorced,4,No
+45,Non-Travel,Research & Development,4,1,4,5083,No,17,0,Divorced,4,No
+40,Travel_Rarely,Research & Development,1,3,1,10521,Yes,29,19,Married,3,No
+58,Travel_Frequently,Research & Development,13,4,1,19249,No,24,12,Divorced,3,Yes
+55,Travel_Rarely,Human Resources,20,2,2,2773,No,18,0,Single,3,No
+52,Travel_Frequently,Research & Development,22,5,4,6732,No,7,4,Married,1,No
+49,Travel_Rarely,Research & Development,7,4,1,8795,Yes,27,4,Single,1,No
+56,Travel_Frequently,Research & Development,15,2,1,8984,No,7,13,Divorced,1,No
+42,Travel_Frequently,Research & Development,23,1,4,4567,No,30,13,Single,3,No
+29,Travel_Rarely,Research & Development,14,1,2,18121,No,2,7,Married,2,No
+24,Travel_Rarely,Research & Development,23,4,2,3674,No,2,3,Married,4,No
+55,Travel_Frequently,Sales,19,4,4,12875,Yes,21,6,Married,1,No
+53,Non-Travel,Sales,22,3,2,13572,No,16,19,Single,2,No
+50,Travel_Rarely,Sales,29,2,1,2739,Yes,35,18,Married,3,No
+29,Travel_Frequently,Sales,24,4,4,3545,No,16,14,Single,1,No
+38,Non-Travel,Sales,20,3,1,11327,No,13,3,Divorced,3,No
+51,Travel_Frequently,Research & Development,29,3,3,7127,Yes,8,18,Divorced,2,No
+20,Non-Travel,Sales,24,4,3,11065,No,29,8,Single,1,No
+24,Travel_Frequently,Research & Development,18,1,2,12492,No,20,12,Married,1,Yes
+23,Travel_Rarely,Sales,10,2,3,15749,Yes,11,13,Single,1,Yes
+35,Travel_Rarely,Sales,9,2,1,11045,No,36,13,Single,1,No
+43,Travel_Rarely,Research & Development,25,1,3,11521,Yes,31,9,Single,2,No
+35,Travel_Frequently,Research & Development,8,4,1,10669,No,10,15,Divorced,1,No
+21,Travel_Frequently,Sales,26,2,2,13283,No,19,4,Single,4,Yes
+47,Travel_Rarely,Research & Development,29,4,2,8998,No,34,5,Divorced,4,Yes
+51,Travel_Frequently,Research & Development,10,4,1,15440,No,10,1,Single,3,No
+46,Travel_Frequently,Research & Development,17,3,3,14697,No,7,12,Divorced,1,No
+39,Travel_Rarely,Research & Development,2,1,2,15733,No,3,12,Single,4,No
+43,Travel_Rarely,Human Resources,6,4,4,3269,Yes,26,18,Single,4,No
+31,Travel_Rarely,Research & Development,26,5,2,9868,No,39,17,Married,4,No
+54,Travel_Rarely,Research & Development,5,1,3,14373,No,37,18,Married,2,No
+52,Travel_Rarely,Research & Development,28,2,4,7961,Yes,29,0,Single,1,No
+52,Travel_Rarely,Sales,9,3,3,17734,No,26,7,Single,2,No
+56,Travel_Rarely,Research & Development,5,2,1,11661,No,20,15,Single,2,No
+31,Travel_Rarely,Sales,18,2,4,10569,No,19,1,Single,4,No
+22,Travel_Rarely,Research & Development,26,1,3,9557,Yes,3,7,Married,4,No
+20,Travel_Rarely,Research & Development,20,2,4,10433,Yes,10,5,Divorced,3,No
+52,Travel_Frequently,Research & Development,9,4,3,17653,Yes,12,15,Single,1,Yes
+59,Travel_Rarely,Sales,17,2,4,11111,No,8,10,Married,1,No
+29,Non-Travel,Sales,27,3,3,7682,Yes,3,16,Single,4,No
+48,Non-Travel,Research & Development,17,3,1,17479,No,11,18,Single,4,No
+32,Travel_Rarely,Research & Development,12,5,4,17047,Yes,8,10,Divorced,1,No
+31,Travel_Rarely,Research & Development,7,3,4,10084,No,12,7,Single,3,No
+50,Travel_Rarely,Sales,27,2,4,18453,No,25,3,Single,4,No
+21,Travel_Rarely,Research & Development,3,3,4,8200,No,37,10,Divorced,3,No
+54,Travel_Rarely,Sales,10,1,1,12278,Yes,12,7,Divorced,2,No
+42,Travel_Rarely,Human Resources,2,3,4,4007,No,38,8,Divorced,4,Yes
+36,Travel_Rarely,Sales,25,4,2,17802,Yes,27,1,Divorced,2,No
+45,Travel_Rarely,Research & Development,3,1,1,15329,No,18,15,Married,4,Yes
+27,Travel_Rarely,Sales,16,5,2,4779,No,23,5,Married,2,No
+48,Travel_Rarely,Research & Development,2,4,4,2755,Yes,18,18,Married,4,No
+45,Travel_Rarely,Research & Development,28,2,3,8495,No,12,7,Single,3,No
+29,Travel_Rarely,Sales,24,2,2,12187,No,12,13,Divorced,3,No
+45,Travel_Rarely,Research & Development,10,2,4,11513,Yes,27,15,Divorced,3,No
+53,Non-Travel,Sales,6,4,2,19400,No,1,11,Married,2,No
+26,Travel_Rarely,Sales,22,4,4,9347,Yes,9,4,Single,3,No
+23,Travel_Rarely,Research & Development,26,4,4,16249,No,21,18,Single,2,Yes
+30,Travel_Rarely,Research & Development,11,1,4,16879,No,12,17,Single,4,No
+48,Travel_Rarely,Research & Development,23,1,3,16057,Yes,8,8,Married,2,No
+55,Non-Travel,Research & Development,7,2,2,14057,No,32,1,Single,4,Yes
+44,Travel_Frequently,Research & Development,27,3,1,6938,No,13,19,Single,1,No
+40,Travel_Rarely,Sales,29,2,1,2737,No,19,11,Single,1,No
+55,Travel_Frequently,Sales,15,5,1,8200,No,14,1,Divorced,1,Yes
+29,Non-Travel,Research & Development,6,1,1,10371,No,31,9,Married,2,Yes
+56,Non-Travel,Human Resources,20,4,4,18615,No,32,0,Divorced,1,No
+28,Travel_Frequently,Sales,27,1,2,10534,No,16,3,Divorced,1,Yes
+43,Travel_Frequently,Sales,9,4,2,4623,No,23,11,Married,1,Yes
+54,Travel_Rarely,Research & Development,22,5,3,10646,No,29,8,Divorced,4,No
+54,Travel_Rarely,Human Resources,20,5,2,15543,No,12,3,Single,3,Yes
+55,Travel_Rarely,Sales,12,1,2,14817,No,15,8,Single,2,No
+37,Travel_Rarely,Research & Development,19,4,2,6497,No,1,5,Single,1,No
+58,Travel_Rarely,Research & Development,20,5,3,9933,No,16,0,Single,4,No
+51,Travel_Rarely,Sales,3,2,1,8727,No,31,9,Married,3,No
+43,Travel_Rarely,Sales,15,2,2,14156,No,7,13,Divorced,3,Yes
+42,Travel_Frequently,Research & Development,2,4,3,19949,No,2,17,Divorced,3,No
+51,Non-Travel,Research & Development,21,1,3,18692,No,11,5,Single,4,No
+56,Travel_Rarely,Sales,2,5,4,10627,Yes,19,17,Single,1,Yes
+31,Travel_Rarely,Research & Development,22,1,3,10368,No,15,19,Divorced,3,Yes
+32,Travel_Frequently,Research & Development,3,2,1,18522,No,13,15,Married,4,Yes
+42,Travel_Rarely,Research & Development,6,5,2,18577,No,15,14,Divorced,4,No
+44,Travel_Frequently,Research & Development,15,1,3,17577,Yes,32,15,Single,2,No
+54,Travel_Rarely,Research & Development,27,3,1,15472,Yes,29,7,Single,4,Yes
+49,Travel_Rarely,Research & Development,10,4,3,2942,No,11,12,Married,3,No
+36,Non-Travel,Research & Development,9,4,3,6620,No,14,10,Divorced,3,No
+39,Travel_Rarely,Research & Development,1,3,3,18195,Yes,17,6,Married,4,No
+44,Travel_Rarely,Research & Development,16,2,3,13154,No,27,16,Married,3,No
+41,Travel_Frequently,Research & Development,6,5,3,8353,No,22,17,Single,4,Yes
+32,Travel_Rarely,Sales,9,4,1,11145,Yes,13,18,Divorced,3,Yes
+38,Travel_Rarely,Research & Development,27,3,2,11494,No,29,12,Single,2,No
+55,Non-Travel,Research & Development,4,3,2,15562,No,32,14,Divorced,1,No
+31,Travel_Rarely,Sales,27,2,2,4880,No,14,0,Single,2,No
+38,Travel_Frequently,Research & Development,28,2,2,2545,No,6,15,Single,2,No
+31,Travel_Rarely,Research & Development,2,1,1,16132,No,14,4,Divorced,1,Yes
+28,Travel_Rarely,Sales,29,4,4,15304,No,37,2,Divorced,3,No
+26,Travel_Rarely,Research & Development,4,1,4,3927,No,10,9,Single,1,No
+47,Travel_Rarely,Sales,1,3,1,18388,Yes,28,18,Divorced,4,Yes
+33,Non-Travel,Sales,19,5,1,13673,Yes,30,4,Single,1,No
+50,Non-Travel,Research & Development,26,5,3,17372,No,24,6,Divorced,2,No
+38,Travel_Rarely,Sales,25,2,3,4663,No,23,13,Single,1,No
+35,Travel_Frequently,Research & Development,10,5,3,17033,Yes,18,2,Single,3,No
+24,Travel_Rarely,Research & Development,21,5,2,11465,No,1,12,Single,2,Yes
+54,Travel_Rarely,Research & Development,15,5,3,5326,Yes,21,12,Married,4,Yes
+31,Travel_Rarely,Research & Development,27,3,4,5659,No,19,9,Divorced,3,No
+44,Travel_Rarely,Sales,22,5,2,19515,No,32,1,Single,2,Yes
+40,Travel_Rarely,Research & Development,19,5,3,6763,No,7,5,Married,4,No
+55,Travel_Frequently,Sales,16,5,2,12828,No,24,7,Single,3,Yes
+42,Travel_Rarely,Research & Development,21,1,4,16820,Yes,8,3,Married,4,No
+35,Travel_Rarely,Research & Development,27,3,3,13221,No,33,11,Single,1,No
+58,Travel_Rarely,Sales,24,2,4,13211,Yes,22,14,Single,1,No
+58,Travel_Rarely,Research & Development,22,1,4,15569,No,4,7,Married,4,No
+33,Travel_Frequently,Research & Development,4,4,4,7092,Yes,24,6,Married,1,No
+50,Travel_Rarely,Research & Development,2,3,3,8022,No,7,13,Divorced,4,No
+24,Travel_Rarely,Research & Development,25,3,1,14569,No,15,18,Divorced,3,No
+54,Travel_Rarely,Sales,13,4,3,15515,No,14,13,Married,2,No
+42,Travel_Rarely,Research & Development,28,4,4,8159,No,0,12,Divorced,4,Yes
+48,Travel_Rarely,Sales,1,4,3,15223,No,21,0,Married,2,No
+30,Travel_Rarely,Research & Development,17,2,4,10445,Yes,2,18,Divorced,2,Yes
+37,Travel_Frequently,Human Resources,13,5,1,13022,Yes,37,0,Single,4,Yes
+31,Travel_Frequently,Research & Development,4,3,2,5044,No,13,3,Divorced,1,Yes
+28,Travel_Rarely,Research & Development,7,5,1,11612,Yes,35,9,Single,3,Yes
+29,Travel_Rarely,Sales,17,5,1,7636,Yes,17,2,Single,2,No
+36,Travel_Rarely,Research & Development,9,4,2,13593,No,17,19,Divorced,3,Yes
+57,Travel_Rarely,Research & Development,4,2,3,18179,No,2,8,Married,2,No
+26,Travel_Rarely,Sales,19,1,2,4892,No,9,2,Single,4,No
+32,Travel_Rarely,Research & Development,1,2,3,7812,No,38,5,Single,1,No
+59,Travel_Rarely,Sales,10,5,3,2654,No,0,5,Divorced,3,No
+28,Travel_Rarely,Research & Development,4,2,4,19143,Yes,26,11,Married,2,Yes
+46,Travel_Rarely,Research & Development,9,4,4,3798,No,26,0,Married,4,No
+21,Travel_Rarely,Research & Development,13,1,2,7159,No,10,15,Divorced,4,Yes
+24,Travel_Rarely,Sales,14,4,1,13618,No,4,4,Married,2,Yes
+48,Travel_Rarely,Research & Development,10,1,2,10446,Yes,6,8,Divorced,2,Yes
+56,Travel_Rarely,Research & Development,6,5,3,5823,No,18,9,Divorced,2,No
+57,Travel_Frequently,Research & Development,16,1,4,18099,Yes,28,12,Divorced,1,No
+38,Travel_Rarely,Research & Development,6,1,2,9787,Yes,14,14,Single,2,No
+27,Non-Travel,Research & Development,17,1,2,13196,Yes,34,11,Single,2,No
+20,Travel_Rarely,Research & Development,10,2,4,8380,No,36,4,Single,1,No
+41,Travel_Frequently,Research & Development,18,2,4,19392,No,11,4,Divorced,4,No
+36,Travel_Rarely,Research & Development,27,5,4,11702,No,29,17,Single,2,No
+26,Travel_Frequently,Research & Development,22,1,3,4682,No,19,11,Single,3,No
+44,Travel_Frequently,Research & Development,18,3,4,2989,No,36,2,Single,4,Yes
+23,Travel_Rarely,Research & Development,3,5,1,14476,Yes,2,6,Divorced,3,No
+55,Travel_Rarely,Research & Development,20,1,2,10446,Yes,8,16,Divorced,2,Yes
+25,Travel_Rarely,Sales,27,1,4,6711,No,38,18,Divorced,1,No
+50,Travel_Rarely,Sales,21,2,4,8479,No,25,17,Single,1,No
+38,Travel_Rarely,Sales,25,5,3,15161,No,1,0,Married,1,No
+58,Travel_Rarely,Sales,28,1,3,16635,Yes,22,4,Single,2,No
+46,Travel_Rarely,Research & Development,15,1,2,10075,Yes,22,1,Single,2,Yes
+29,Travel_Rarely,Research & Development,15,5,1,3007,Yes,20,0,Divorced,3,Yes
+45,Travel_Frequently,Research & Development,4,3,2,9688,No,15,6,Divorced,1,No
+38,Travel_Rarely,Research & Development,29,5,4,12763,No,8,10,Single,2,No
+58,Non-Travel,Human Resources,27,5,1,5908,No,12,10,Single,4,No
+22,Travel_Rarely,Research & Development,9,3,1,13957,No,27,17,Married,2,Yes
+32,Travel_Rarely,Research & Development,27,5,1,6379,No,26,16,Married,2,No
+47,Travel_Rarely,Research & Development,26,1,1,18482,No,16,1,Divorced,4,No
+39,Travel_Rarely,Research & Development,19,5,2,2877,Yes,37,6,Married,1,No
+47,Travel_Frequently,Sales,24,3,3,17585,No,35,6,Married,4,Yes
+27,Travel_Rarely,Research & Development,28,4,3,19772,No,0,9,Divorced,1,Yes
+58,Travel_Frequently,Research & Development,17,5,4,4637,Yes,17,2,Married,4,No
+20,Travel_Rarely,Research & Development,11,2,3,9242,No,8,11,Single,3,No
+22,Travel_Rarely,Sales,25,1,3,11257,No,12,2,Married,1,No
+32,Travel_Rarely,Research & Development,9,1,3,10613,No,39,10,Divorced,2,No
+47,Travel_Rarely,Research & Development,10,2,3,4883,No,14,11,Single,3,Yes
+44,Travel_Rarely,Sales,18,2,4,3204,No,3,3,Married,1,No
+52,Travel_Rarely,Research & Development,20,5,2,18928,No,32,15,Single,1,No
+57,Travel_Rarely,Research & Development,13,2,1,13831,Yes,23,19,Single,1,No
+25,Travel_Rarely,Research & Development,8,4,3,17464,Yes,35,17,Married,4,Yes
+51,Travel_Rarely,Sales,7,3,2,19607,Yes,9,3,Married,1,No
+40,Travel_Rarely,Research & Development,17,2,3,15994,Yes,35,5,Divorced,2,No
+35,Travel_Rarely,Research & Development,21,2,3,8520,No,19,14,Divorced,1,No
+40,Travel_Rarely,Research & Development,23,4,1,2654,No,10,0,Single,2,No
+30,Travel_Rarely,Sales,15,1,1,10412,Yes,11,2,Divorced,2,Yes
+56,Travel_Rarely,Research & Development,20,1,1,5666,No,17,4,Single,2,No
+55,Travel_Rarely,Research & Development,15,5,3,6277,Yes,29,16,Single,3,No
+54,Travel_Rarely,Research & Development,1,4,3,7515,No,36,13,Divorced,2,Yes
+38,Travel_Rarely,Research & Development,25,3,3,11205,Yes,19,8,Divorced,4,No
+39,Travel_Frequently,Sales,14,3,1,17198,No,24,2,Divorced,1,No
+37,Travel_Rarely,Research & Development,5,4,4,5985,Yes,11,12,Married,4,Yes
+33,Travel_Rarely,Sales,11,3,2,15135,No,20,2,Single,3,No
+34,Travel_Rarely,Research & Development,16,1,4,10167,No,24,10,Single,1,No
+50,Travel_Rarely,Sales,2,3,3,9448,No,10,1,Single,2,No
+20,Travel_Rarely,Research & Development,8,3,3,5681,Yes,8,14,Divorced,1,Yes
+22,Travel_Rarely,Research & Development,11,4,4,18956,Yes,24,12,Divorced,3,Yes
+35,Travel_Frequently,Research & Development,29,4,3,11524,Yes,34,18,Divorced,3,Yes
+42,Travel_Rarely,Sales,18,3,2,6753,No,31,15,Divorced,4,Yes
+30,Travel_Rarely,Research & Development,3,2,3,9082,Yes,13,17,Divorced,1,Yes
+31,Travel_Rarely,Sales,26,4,2,6002,No,0,6,Married,1,Yes
+29,Travel_Rarely,Research & Development,1,5,4,7629,No,16,12,Divorced,1,No
+51,Travel_Rarely,Research & Development,11,5,4,14278,No,24,3,Single,4,No
+35,Travel_Rarely,Research & Development,16,1,3,10417,No,7,8,Divorced,3,No
+27,Travel_Rarely,Research & Development,18,3,2,3997,Yes,4,9,Single,2,No
+57,Non-Travel,Research & Development,16,2,3,10963,Yes,4,8,Divorced,1,No
+31,Travel_Rarely,Sales,23,1,1,17784,No,34,6,Divorced,4,No
+43,Travel_Rarely,Research & Development,10,3,1,6524,No,18,14,Single,4,No
+47,Travel_Rarely,Research & Development,18,4,1,5407,Yes,22,7,Single,2,Yes
+27,Travel_Rarely,Research & Development,6,5,1,8731,Yes,8,18,Single,3,Yes
+47,Travel_Rarely,Sales,19,2,3,9795,No,29,10,Single,1,Yes
+55,Travel_Rarely,Research & Development,4,5,1,13332,Yes,15,4,Married,1,Yes
+45,Travel_Frequently,Research & Development,27,4,2,4911,No,32,1,Single,4,Yes
+27,Travel_Frequently,Research & Development,13,3,4,18634,No,1,9,Divorced,3,No
+47,Travel_Rarely,Research & Development,24,4,4,17194,Yes,13,15,Divorced,1,No
+47,Travel_Frequently,Research & Development,14,4,1,6951,Yes,0,12,Married,2,No
+56,Travel_Rarely,Sales,3,5,1,10098,Yes,25,7,Single,3,Yes
+55,Travel_Rarely,Sales,10,2,1,18117,No,24,8,Divorced,3,No
+46,Travel_Rarely,Human Resources,6,4,3,10102,No,15,10,Married,4,No
+36,Non-Travel,Sales,1,5,4,7565,No,14,10,Divorced,4,No
+28,Travel_Rarely,Human Resources,23,2,1,3173,No,25,15,Married,1,No
+52,Travel_Rarely,Research & Development,24,3,2,10624,No,15,9,Married,4,Yes
+39,Travel_Rarely,Sales,27,3,1,16394,Yes,13,11,Single,3,No
+32,Travel_Rarely,Sales,14,1,4,15256,Yes,28,5,Married,1,No
+47,Travel_Rarely,Sales,8,5,1,2835,No,23,11,Divorced,1,No
+48,Travel_Rarely,Research & Development,19,2,4,13824,Yes,14,9,Divorced,3,No
+32,Travel_Rarely,Research & Development,14,4,1,6567,Yes,18,17,Single,1,No
+54,Travel_Rarely,Research & Development,10,3,2,5815,No,7,17,Single,2,No
+25,Travel_Rarely,Research & Development,17,2,1,18630,No,33,3,Married,2,No
+37,Travel_Rarely,Sales,9,5,2,4429,No,1,8,Single,1,Yes
+24,Travel_Rarely,Research & Development,29,1,2,11182,No,26,6,Divorced,4,No
+44,Travel_Rarely,Sales,6,3,1,11118,Yes,9,17,Divorced,2,Yes
+21,Travel_Rarely,Research & Development,11,2,2,13630,No,34,7,Single,1,Yes
+29,Travel_Rarely,Research & Development,25,2,3,4607,Yes,22,10,Single,2,No
+49,Travel_Rarely,Research & Development,7,2,1,7930,No,7,6,Single,4,No
+24,Non-Travel,Research & Development,17,5,1,6022,No,27,8,Married,3,No
+52,Travel_Rarely,Research & Development,28,5,2,13991,Yes,22,7,Married,1,Yes
+20,Travel_Rarely,Human Resources,28,5,2,8617,No,3,2,Divorced,1,No
+37,Travel_Rarely,Research & Development,1,4,1,5151,Yes,13,16,Married,1,Yes
+51,Travel_Rarely,Sales,22,2,3,7580,No,28,1,Married,1,No
+30,Travel_Rarely,Research & Development,5,3,2,9054,No,0,14,Married,1,Yes
+40,Travel_Rarely,Sales,9,5,2,9619,No,3,13,Married,1,Yes
+45,Travel_Rarely,Sales,18,5,4,17823,No,31,17,Divorced,4,Yes
+44,Travel_Rarely,Human Resources,24,2,3,15247,Yes,32,15,Single,3,No
+41,Non-Travel,Research & Development,27,5,3,6573,No,25,19,Divorced,4,Yes
+46,Travel_Frequently,Human Resources,21,4,1,17339,No,16,3,Married,4,No
+32,Travel_Rarely,Research & Development,2,4,3,5491,Yes,38,19,Single,3,No
+52,Travel_Rarely,Research & Development,29,5,1,2706,No,22,5,Single,4,Yes
+53,Travel_Frequently,Sales,26,2,4,17728,No,31,5,Single,2,No
+54,Travel_Rarely,Sales,11,2,3,8997,Yes,14,10,Divorced,4,No
+20,Travel_Rarely,Research & Development,27,2,2,7233,No,12,16,Single,1,No
+40,Non-Travel,Research & Development,28,1,4,7755,Yes,1,2,Divorced,2,No
+25,Travel_Rarely,Research & Development,6,5,1,19718,No,18,12,Divorced,2,No
+47,Travel_Rarely,Research & Development,26,2,4,8851,Yes,23,2,Married,3,No
+36,Non-Travel,Sales,8,4,1,14126,No,23,15,Married,4,No
+24,Travel_Rarely,Research & Development,4,3,4,9865,No,10,14,Single,4,No
+50,Travel_Rarely,Research & Development,18,3,1,14118,No,21,10,Single,2,Yes
+24,Travel_Rarely,Sales,28,2,3,5317,No,14,17,Married,4,No
+57,Travel_Frequently,Research & Development,11,3,2,14212,No,9,14,Divorced,4,No
+22,Travel_Frequently,Research & Development,5,3,1,13347,No,26,4,Divorced,3,Yes
+42,Travel_Frequently,Sales,15,1,4,12390,Yes,8,15,Married,2,No
+56,Travel_Rarely,Research & Development,28,4,1,16863,No,27,15,Divorced,1,No
+56,Travel_Frequently,Human Resources,18,4,1,18548,No,0,16,Married,2,No
+29,Non-Travel,Sales,2,1,1,9060,No,16,8,Married,3,No
+29,Travel_Rarely,Research & Development,22,1,4,17504,No,30,2,Single,3,No
+38,Non-Travel,Sales,11,3,2,5057,No,9,19,Single,3,No
+36,Travel_Frequently,Research & Development,26,5,3,6428,No,36,12,Married,4,No
+40,Travel_Rarely,Research & Development,25,3,2,2402,No,28,2,Single,2,No
+33,Travel_Rarely,Research & Development,13,1,1,10605,Yes,17,6,Married,4,No
+28,Travel_Rarely,Research & Development,4,4,4,17761,No,37,5,Divorced,4,Yes
+20,Travel_Rarely,Research & Development,22,3,2,2867,No,38,8,Divorced,2,Yes
+32,Travel_Rarely,Research & Development,7,5,1,15779,No,5,11,Divorced,3,Yes
+23,Travel_Rarely,Research & Development,29,3,3,17155,No,39,14,Divorced,1,Yes
+20,Travel_Frequently,Sales,11,2,3,10210,Yes,11,19,Married,1,No
+59,Non-Travel,Research & Development,22,3,3,2364,No,13,2,Divorced,2,No
+51,Travel_Frequently,Research & Development,24,1,1,17366,No,9,9,Divorced,2,Yes
+53,Travel_Rarely,Research & Development,4,4,4,8571,Yes,19,0,Divorced,3,Yes
+47,Travel_Rarely,Sales,28,4,2,18963,No,14,18,Divorced,2,No
+50,Travel_Rarely,Research & Development,15,1,3,16017,Yes,30,18,Married,2,Yes
+27,Travel_Rarely,Research & Development,1,2,1,8468,No,6,12,Divorced,3,No
+58,Travel_Frequently,Research & Development,23,1,1,6150,Yes,9,11,Single,3,Yes
+45,Non-Travel,Research & Development,3,3,2,15065,No,9,0,Single,4,No
+53,Travel_Rarely,Sales,14,1,3,6137,No,38,18,Single,2,No
+22,Non-Travel,Research & Development,6,1,1,14236,No,27,15,Single,1,No
+31,Travel_Frequently,Research & Development,18,2,2,18836,No,29,14,Single,2,No
+20,Travel_Rarely,Sales,25,3,4,14153,No,36,15,Single,1,No
+24,Travel_Frequently,Research & Development,1,5,4,15833,Yes,2,10,Married,1,No
+49,Travel_Rarely,Research & Development,6,5,4,3381,Yes,14,5,Single,1,Yes
+49,Travel_Rarely,Sales,6,4,3,10154,No,20,10,Divorced,4,No
+36,Travel_Rarely,Human Resources,21,1,2,3467,Yes,36,2,Single,3,No
+42,Travel_Rarely,Research & Development,16,4,2,15439,No,11,14,Married,3,No
+34,Travel_Rarely,Research & Development,29,2,1,19264,No,3,0,Single,4,No
+56,Travel_Rarely,Sales,5,5,1,14006,No,8,6,Divorced,3,No
+40,Travel_Rarely,Research & Development,17,1,1,5149,No,38,0,Divorced,4,No
+33,Travel_Rarely,Research & Development,10,2,2,9892,Yes,27,16,Married,2,No
+21,Travel_Rarely,Research & Development,28,2,1,18136,No,22,8,Married,4,Yes
+30,Travel_Rarely,Research & Development,21,1,2,3168,No,39,12,Married,3,Yes
+58,Travel_Rarely,Research & Development,18,2,2,14356,No,21,10,Married,3,No
+57,Travel_Rarely,Research & Development,7,1,4,5129,No,23,19,Single,2,No
+53,Travel_Rarely,Research & Development,3,1,1,17032,Yes,25,5,Single,4,No
+57,Travel_Rarely,Research & Development,13,3,4,4526,No,29,0,Divorced,2,No
+53,Travel_Rarely,Research & Development,15,4,3,13059,No,32,6,Married,1,No
+37,Travel_Rarely,Research & Development,20,2,3,5516,No,15,11,Married,4,No
+49,Travel_Frequently,Research & Development,19,2,3,12386,Yes,21,19,Single,2,No
+34,Travel_Rarely,Research & Development,3,3,2,5555,No,17,18,Married,2,Yes
+46,Travel_Rarely,Research & Development,4,3,2,18012,No,6,16,Divorced,3,No
+53,Non-Travel,Research & Development,5,3,2,16157,Yes,25,3,Divorced,4,Yes
+57,Travel_Frequently,Research & Development,1,5,1,7111,No,7,2,Married,1,Yes
+52,Non-Travel,Research & Development,4,5,4,8752,No,5,0,Divorced,1,Yes
+43,Travel_Frequently,Research & Development,12,5,2,18829,No,29,17,Divorced,4,No
+34,Travel_Rarely,Research & Development,28,1,4,8364,No,38,14,Single,4,No
+49,Travel_Rarely,Human Resources,27,2,4,5626,Yes,22,7,Divorced,2,No
+36,Travel_Rarely,Sales,24,4,4,5875,No,31,0,Married,3,No
+24,Travel_Rarely,Sales,10,1,1,7497,No,21,19,Married,3,No
+48,Travel_Rarely,Research & Development,23,2,1,17979,No,8,13,Divorced,3,No
+23,Travel_Rarely,Sales,25,2,3,13529,No,30,3,Married,4,No
+29,Travel_Rarely,Sales,21,3,3,18645,No,6,4,Single,3,No
+36,Travel_Frequently,Research & Development,29,3,4,15382,Yes,8,12,Divorced,2,Yes
+29,Travel_Frequently,Sales,26,1,3,6025,No,12,14,Divorced,4,No
+36,Travel_Rarely,Sales,20,3,4,12458,No,2,5,Divorced,4,No
+39,Travel_Frequently,Human Resources,24,2,1,15844,No,34,0,Married,3,Yes
+43,Travel_Rarely,Sales,25,3,1,6175,No,32,18,Married,1,Yes
+24,Travel_Frequently,Research & Development,13,5,1,11174,No,20,12,Divorced,1,No
+53,Travel_Rarely,Research & Development,23,3,2,5443,No,30,5,Married,2,No
+25,Non-Travel,Research & Development,14,2,4,12725,Yes,33,14,Married,3,No
+21,Travel_Rarely,Sales,23,1,1,2693,No,31,15,Divorced,3,No
+32,Travel_Rarely,Research & Development,5,4,4,10347,No,34,15,Divorced,4,No
+30,Travel_Rarely,Research & Development,4,3,3,13780,No,14,9,Married,4,No
+42,Travel_Rarely,Research & Development,14,2,3,15841,No,31,8,Divorced,3,No
+35,Travel_Rarely,Research & Development,10,4,1,16254,No,5,8,Divorced,4,No
+50,Travel_Rarely,Research & Development,17,4,4,16021,No,20,16,Divorced,3,No
+30,Travel_Rarely,Research & Development,10,5,1,15368,No,32,16,Divorced,2,Yes
+35,Travel_Rarely,Research & Development,26,4,3,7724,No,31,16,Married,4,Yes
+27,Travel_Rarely,Research & Development,7,2,1,3407,No,18,11,Divorced,3,No
+23,Non-Travel,Research & Development,16,2,4,10032,No,32,12,Single,4,No
+59,Travel_Rarely,Human Resources,1,3,3,16572,No,27,11,Divorced,2,No
+23,Travel_Rarely,Sales,17,3,2,19794,No,30,13,Single,4,No
+44,Travel_Rarely,Human Resources,21,3,3,9394,No,20,9,Divorced,3,No
+22,Travel_Frequently,Sales,29,4,2,18935,No,33,18,Single,4,No
+51,Travel_Rarely,Sales,9,4,1,13586,No,14,1,Single,4,No
+22,Non-Travel,Sales,6,5,1,14926,Yes,13,3,Divorced,3,No
+46,Travel_Frequently,Research & Development,19,3,4,2997,Yes,18,18,Divorced,1,No
+48,Travel_Rarely,Research & Development,13,1,2,16390,No,14,6,Divorced,4,No
+51,Travel_Rarely,Sales,3,5,1,8099,No,5,14,Single,4,No
+38,Travel_Frequently,Sales,7,1,2,15509,No,8,14,Married,2,No
+40,Travel_Frequently,Research & Development,22,4,1,7490,No,36,5,Married,1,No
+24,Travel_Rarely,Research & Development,9,5,3,7616,Yes,19,2,Divorced,2,No
+37,Travel_Rarely,Research & Development,22,5,1,17958,No,33,5,Married,3,No
+47,Travel_Frequently,Research & Development,5,2,4,4248,No,37,15,Married,3,No
+41,Travel_Rarely,Research & Development,10,4,3,19232,No,25,1,Divorced,2,No
+40,Non-Travel,Sales,23,4,4,12748,No,17,6,Single,4,No
+25,Travel_Rarely,Research & Development,17,5,3,12514,Yes,27,10,Divorced,1,No
+20,Travel_Rarely,Research & Development,12,4,2,10695,Yes,8,6,Married,2,No
+24,Travel_Frequently,Sales,23,5,4,10070,No,31,3,Single,2,No
+31,Travel_Rarely,Research & Development,16,2,1,10894,No,5,19,Married,3,No
+45,Travel_Rarely,Sales,3,5,2,18698,No,13,6,Single,4,Yes
+53,Travel_Rarely,Research & Development,25,4,1,17123,Yes,27,3,Married,1,No
+33,Travel_Rarely,Research & Development,22,4,3,4376,Yes,23,11,Divorced,2,No
+45,Travel_Rarely,Research & Development,9,5,3,6378,No,12,4,Married,1,Yes
+46,Travel_Rarely,Research & Development,29,5,1,13182,No,11,18,Married,1,No
+28,Travel_Rarely,Research & Development,15,5,1,2574,No,18,4,Single,2,No
+45,Travel_Frequently,Sales,5,3,2,15330,Yes,20,18,Married,1,No
+41,Travel_Rarely,Sales,23,4,1,10949,No,26,2,Divorced,3,Yes
+49,Travel_Rarely,Research & Development,13,4,4,7670,Yes,18,10,Divorced,4,No
+36,Travel_Rarely,Research & Development,14,3,4,8567,Yes,23,6,Divorced,4,Yes
+45,Non-Travel,Sales,20,5,1,14716,No,25,16,Single,4,No
+55,Travel_Frequently,Research & Development,15,2,4,8117,Yes,27,8,Single,3,No
+20,Travel_Rarely,Sales,16,5,1,9837,Yes,17,8,Married,3,No
+27,Travel_Rarely,Research & Development,23,5,2,18587,No,35,9,Married,3,No
+54,Travel_Rarely,Sales,13,3,4,16531,No,28,12,Married,4,No
+34,Travel_Frequently,Research & Development,17,4,4,10498,No,16,14,Single,1,No
+41,Travel_Frequently,Research & Development,23,5,1,6109,No,3,4,Single,3,No
+33,Travel_Rarely,Sales,8,4,4,19106,Yes,28,2,Married,2,No
+45,Travel_Frequently,Research & Development,21,1,3,15521,Yes,3,7,Single,3,No
+47,Travel_Frequently,Research & Development,2,4,2,10720,No,9,19,Single,2,Yes
+42,Travel_Rarely,Sales,5,2,2,6893,No,24,9,Divorced,4,No
+33,Travel_Rarely,Sales,6,2,4,18727,No,30,12,Divorced,2,No
+43,Travel_Rarely,Sales,12,5,4,10400,Yes,2,2,Married,3,No
+21,Travel_Rarely,Sales,18,4,3,16606,No,1,7,Married,3,No
+45,Travel_Frequently,Research & Development,22,5,3,12139,Yes,24,8,Divorced,1,Yes
+33,Travel_Rarely,Research & Development,22,3,4,19303,No,5,11,Single,4,Yes
+26,Travel_Rarely,Research & Development,1,2,4,4044,No,25,10,Married,2,No
+22,Travel_Rarely,Sales,17,5,3,18802,No,7,1,Married,4,No
+42,Travel_Rarely,Sales,11,3,1,19483,No,34,17,Married,3,Yes
+37,Travel_Rarely,Sales,10,5,3,5392,No,26,8,Single,1,No
+57,Travel_Rarely,Research & Development,19,4,1,12672,No,24,1,Divorced,3,Yes
+54,Travel_Rarely,Research & Development,14,4,2,16444,No,17,1,Married,3,Yes
+34,Travel_Rarely,Sales,26,4,2,8784,Yes,0,2,Divorced,3,Yes
+44,Travel_Rarely,Research & Development,10,4,3,19929,No,38,15,Divorced,2,No
+56,Travel_Rarely,Research & Development,15,1,1,3070,Yes,2,18,Single,3,Yes
+47,Travel_Rarely,Research & Development,28,3,3,3850,No,3,3,Single,4,No
+29,Travel_Rarely,Research & Development,19,3,3,14390,No,36,17,Single,4,No
+58,Travel_Rarely,Research & Development,4,4,1,4939,No,14,19,Single,1,No
+36,Travel_Rarely,Research & Development,2,1,3,12095,No,7,17,Single,4,No
+58,Travel_Rarely,Research & Development,9,4,2,18301,Yes,37,9,Single,3,No
+41,Travel_Rarely,Research & Development,10,1,4,9194,No,18,10,Married,3,No
+45,Travel_Frequently,Sales,28,4,4,7851,No,25,16,Divorced,4,No
+44,Travel_Rarely,Research & Development,11,2,3,18378,No,38,19,Single,1,No
+36,Travel_Rarely,Sales,14,2,1,2678,No,9,15,Married,1,Yes
+32,Travel_Frequently,Research & Development,7,5,1,2988,No,37,19,Divorced,4,Yes
+39,Travel_Rarely,Sales,23,4,2,3502,No,13,12,Single,2,No
+44,Travel_Rarely,Research & Development,15,3,1,18198,Yes,18,1,Single,2,No
+23,Non-Travel,Research & Development,22,5,1,19809,Yes,29,1,Married,2,Yes
+29,Travel_Frequently,Research & Development,19,2,2,17867,No,4,13,Divorced,2,No
+22,Travel_Rarely,Sales,22,4,3,16266,No,30,3,Single,4,No
+37,Travel_Rarely,Research & Development,15,5,4,8654,No,6,16,Divorced,1,No
+55,Travel_Rarely,Research & Development,28,4,2,4440,No,18,12,Married,3,Yes
+41,Travel_Rarely,Research & Development,24,2,3,12234,No,30,3,Single,3,No
+53,Travel_Rarely,Sales,8,5,2,9367,No,38,2,Divorced,4,No
+27,Travel_Rarely,Research & Development,11,2,3,15490,Yes,23,11,Married,3,No
+59,Travel_Rarely,Sales,29,1,2,4594,Yes,33,7,Married,2,Yes
+38,Travel_Rarely,Sales,9,2,3,7517,No,22,1,Single,1,No
+56,Travel_Frequently,Research & Development,15,4,2,11219,No,39,5,Divorced,4,Yes
+25,Travel_Rarely,Research & Development,1,3,3,8310,No,5,9,Single,1,No
+45,Travel_Rarely,Research & Development,1,2,2,5539,No,37,11,Single,4,No
+53,Travel_Rarely,Research & Development,19,3,4,16744,Yes,35,9,Divorced,4,No
+25,Travel_Rarely,Research & Development,3,1,4,8378,No,26,9,Divorced,4,No
+56,Travel_Rarely,Research & Development,10,5,1,11365,Yes,10,2,Divorced,4,No
+52,Travel_Rarely,Research & Development,8,5,3,13422,No,4,19,Married,1,No
+41,Travel_Rarely,Research & Development,15,3,2,6911,No,16,9,Married,3,No
+40,Travel_Rarely,Sales,10,5,3,2403,No,6,8,Divorced,4,No
+25,Travel_Rarely,Research & Development,1,2,4,15180,No,26,19,Married,2,No
+25,Travel_Rarely,Research & Development,29,3,3,6163,Yes,14,18,Single,4,No
+23,Travel_Rarely,Sales,18,4,2,18471,No,12,13,Divorced,1,No
+49,Travel_Rarely,Research & Development,2,2,3,16336,No,10,1,Single,4,No
+30,Non-Travel,Research & Development,19,2,2,7470,No,25,4,Divorced,2,No
+49,Travel_Rarely,Research & Development,13,2,4,16953,No,21,19,Single,1,No
+50,Travel_Rarely,Research & Development,22,4,4,8276,No,27,7,Divorced,4,No
+43,Travel_Rarely,Research & Development,1,1,4,7739,No,23,6,Single,2,No
+28,Travel_Rarely,Research & Development,2,5,1,8523,Yes,28,5,Divorced,1,No
+22,Non-Travel,Research & Development,29,3,4,16993,No,8,10,Divorced,4,No
+50,Travel_Rarely,Research & Development,16,1,3,14873,Yes,3,11,Married,2,No
+59,Travel_Frequently,Research & Development,15,3,1,15419,No,17,17,Single,1,No
+56,Travel_Rarely,Sales,13,5,4,16457,No,15,18,Married,4,No
+55,Travel_Rarely,Sales,16,4,3,4064,No,32,9,Single,1,Yes
+43,Travel_Rarely,Research & Development,17,2,3,7315,No,28,13,Married,2,No
+50,Travel_Frequently,Research & Development,21,2,3,12566,No,38,2,Divorced,4,No
+25,Travel_Rarely,Research & Development,29,4,2,2317,Yes,9,17,Married,4,No
+21,Travel_Rarely,Research & Development,29,1,1,19886,No,8,14,Married,4,No
+39,Non-Travel,Sales,7,1,3,8130,No,30,5,Divorced,2,No
+47,Travel_Rarely,Sales,24,3,2,9419,No,27,9,Married,3,Yes
+30,Travel_Rarely,Research & Development,26,4,4,4042,Yes,2,11,Divorced,4,No
+23,Travel_Rarely,Sales,17,1,3,6598,No,13,6,Single,2,Yes
+34,Non-Travel,Sales,7,4,2,12214,No,24,16,Married,1,No
+25,Travel_Rarely,Sales,13,5,3,2118,No,14,0,Divorced,1,No
+49,Travel_Frequently,Research & Development,5,2,1,2709,No,1,17,Divorced,2,Yes
+57,Travel_Frequently,Research & Development,26,2,1,17857,No,23,14,Married,3,No
+21,Travel_Rarely,Sales,17,2,4,14601,No,13,18,Single,2,No
+34,Travel_Rarely,Research & Development,3,4,3,5250,No,6,0,Married,1,No
+30,Travel_Rarely,Research & Development,7,4,2,10061,Yes,35,4,Divorced,1,Yes
+27,Travel_Rarely,Human Resources,26,3,4,10609,Yes,23,14,Single,4,Yes
+45,Travel_Frequently,Sales,17,2,3,4603,No,26,2,Married,3,Yes
+24,Travel_Frequently,Research & Development,7,3,4,14046,Yes,36,0,Divorced,2,Yes
+25,Travel_Rarely,Research & Development,21,2,2,19485,No,37,7,Married,1,Yes
+45,Travel_Rarely,Research & Development,1,3,4,9857,No,29,11,Single,1,No
+23,Travel_Rarely,Research & Development,17,3,4,13620,Yes,26,18,Single,1,No
+38,Travel_Rarely,Sales,17,5,4,10177,No,38,11,Single,2,No
+39,Travel_Rarely,Research & Development,11,3,3,13826,No,14,12,Single,2,No
+52,Travel_Rarely,Research & Development,25,4,2,15890,No,25,0,Single,3,No
+39,Travel_Rarely,Sales,27,3,1,18892,No,0,18,Married,4,No
+31,Travel_Rarely,Research & Development,29,2,3,15830,No,3,5,Single,4,Yes
+20,Travel_Rarely,Sales,3,3,1,11484,No,28,7,Single,4,Yes
+45,Travel_Rarely,Research & Development,15,1,1,7495,No,0,3,Divorced,1,No
+33,Travel_Rarely,Research & Development,29,2,3,13267,No,21,4,Single,4,No
+57,Travel_Frequently,Research & Development,21,1,3,9398,Yes,10,6,Divorced,1,Yes
+56,Travel_Rarely,Research & Development,11,2,2,8743,Yes,9,3,Divorced,3,Yes
+30,Non-Travel,Research & Development,26,4,2,7171,No,16,19,Divorced,1,No
+55,Travel_Frequently,Research & Development,28,4,4,18005,Yes,35,3,Married,3,No
+32,Travel_Rarely,Research & Development,16,4,1,18708,Yes,25,14,Married,3,No
+22,Travel_Frequently,Research & Development,25,1,2,15004,No,20,4,Divorced,4,No
+52,Travel_Rarely,Research & Development,22,5,4,12962,Yes,12,8,Married,4,No
+25,Travel_Rarely,Sales,28,2,2,12775,No,8,1,Single,1,No
+29,Travel_Rarely,Research & Development,9,4,3,5557,No,10,6,Married,2,Yes
+24,Travel_Rarely,Research & Development,24,2,2,5587,No,10,16,Single,4,No
+42,Travel_Rarely,Sales,24,1,1,18535,No,5,15,Single,4,No
+29,Travel_Rarely,Research & Development,1,5,2,2954,Yes,0,16,Married,2,Yes
+21,Travel_Rarely,Human Resources,29,1,1,15794,No,5,19,Married,2,No
+32,Travel_Rarely,Sales,25,2,3,2687,No,12,1,Divorced,4,No
+59,Travel_Rarely,Research & Development,22,5,1,10501,No,21,10,Married,2,No
+21,Travel_Frequently,Research & Development,16,5,2,17138,No,30,1,Married,1,No
+39,Travel_Rarely,Research & Development,9,1,4,11694,No,21,0,Married,3,No
+20,Travel_Rarely,Sales,19,4,3,5127,No,36,1,Single,3,No
+56,Travel_Frequently,Sales,12,2,2,14760,Yes,26,8,Single,4,No
+28,Travel_Rarely,Research & Development,19,3,3,13559,No,13,1,Single,4,No
+36,Travel_Rarely,Research & Development,22,3,3,16796,No,4,14,Divorced,1,No
+28,Travel_Rarely,Research & Development,9,1,2,5395,Yes,35,9,Divorced,2,No
+30,Travel_Rarely,Research & Development,7,2,2,2845,No,31,14,Divorced,4,Yes
+34,Non-Travel,Sales,14,2,4,3164,Yes,33,9,Single,3,Yes
+43,Travel_Rarely,Research & Development,29,1,3,14954,No,6,16,Married,1,No
+57,Non-Travel,Sales,19,2,3,7904,No,9,8,Divorced,1,Yes
+54,Travel_Rarely,Research & Development,19,4,2,15731,Yes,16,17,Divorced,2,Yes
+49,Travel_Rarely,Research & Development,2,1,1,2354,No,29,3,Single,4,Yes
+50,Travel_Rarely,Research & Development,9,4,2,4817,Yes,20,8,Divorced,4,No
+24,Travel_Rarely,Research & Development,13,2,3,5832,No,12,15,Married,1,No
+33,Travel_Rarely,Sales,15,1,2,14467,Yes,0,3,Single,3,Yes
+30,Travel_Frequently,Research & Development,3,2,4,10257,No,0,15,Single,4,No
+28,Travel_Frequently,Research & Development,11,1,1,15107,No,32,18,Married,3,No
+53,Travel_Rarely,Research & Development,21,2,2,14458,No,37,0,Married,1,No
+31,Non-Travel,Sales,14,4,4,12713,No,24,5,Married,4,No
+54,Travel_Frequently,Research & Development,25,4,3,4581,No,25,9,Divorced,3,No
+54,Travel_Rarely,Research & Development,8,2,2,11582,No,12,15,Married,1,No
+20,Travel_Rarely,Sales,18,1,3,10418,No,27,3,Single,3,Yes
+59,Travel_Rarely,Research & Development,19,3,4,16419,No,32,12,Married,4,No
+41,Travel_Rarely,Research & Development,16,4,3,13814,No,36,15,Single,2,Yes
+48,Travel_Rarely,Research & Development,2,4,4,3036,Yes,29,19,Single,3,Yes
+27,Travel_Rarely,Sales,8,3,4,12024,No,7,5,Divorced,2,No
+30,Travel_Frequently,Sales,22,2,4,12932,Yes,0,10,Married,4,No
+56,Travel_Rarely,Sales,6,1,2,9435,No,11,2,Divorced,2,Yes
+33,Travel_Rarely,Research & Development,12,2,3,3548,No,4,19,Married,1,No
+49,Non-Travel,Research & Development,15,5,3,7065,No,23,9,Married,2,No
+54,Travel_Frequently,Sales,25,4,1,5407,Yes,5,0,Married,3,No
+40,Travel_Rarely,Research & Development,8,5,1,2639,Yes,24,19,Married,3,Yes
+56,Travel_Frequently,Research & Development,4,4,1,2172,No,0,10,Married,2,No
+24,Travel_Rarely,Sales,15,4,1,7666,No,24,11,Single,1,No
+38,Travel_Rarely,Research & Development,28,5,3,6354,No,0,13,Single,4,No
+33,Travel_Rarely,Research & Development,20,5,4,12109,No,31,7,Married,2,No
+45,Travel_Rarely,Research & Development,25,2,4,4886,No,2,10,Single,3,Yes
+23,Travel_Rarely,Research & Development,17,5,2,4164,No,18,3,Divorced,3,No
+44,Travel_Rarely,Sales,13,2,4,5945,Yes,28,6,Divorced,2,Yes
+44,Travel_Rarely,Research & Development,18,2,3,12401,No,1,9,Divorced,2,No
+37,Travel_Rarely,Research & Development,2,2,3,9746,Yes,8,18,Married,2,Yes
+59,Travel_Rarely,Research & Development,13,4,3,13975,No,16,3,Married,4,No
+27,Travel_Frequently,Research & Development,13,4,2,9754,Yes,35,1,Single,3,Yes
+58,Travel_Rarely,Research & Development,22,5,1,17596,No,16,17,Single,3,Yes
+59,Travel_Rarely,Research & Development,15,4,4,7185,Yes,11,13,Single,3,No
+33,Travel_Rarely,Research & Development,20,5,3,3093,Yes,19,15,Divorced,4,Yes
+51,Travel_Rarely,Research & Development,29,4,3,5880,No,2,10,Divorced,1,No
+57,Travel_Rarely,Research & Development,27,1,1,12686,Yes,3,9,Divorced,3,Yes
+52,Travel_Frequently,Research & Development,10,1,3,12771,Yes,16,16,Divorced,3,No
+42,Travel_Rarely,Sales,29,5,4,12680,No,36,13,Single,1,Yes
+34,Travel_Rarely,Sales,3,4,2,4785,Yes,14,3,Married,4,No
+52,Travel_Rarely,Sales,19,4,3,16799,Yes,32,18,Married,1,No
+44,Travel_Rarely,Research & Development,3,2,4,18280,No,15,1,Divorced,1,No
+36,Travel_Rarely,Research & Development,22,3,3,8539,No,10,6,Married,1,No
+52,Travel_Rarely,Research & Development,14,5,1,19958,No,19,8,Married,1,No
+21,Travel_Rarely,Research & Development,8,3,3,18016,No,37,18,Married,4,No
+33,Travel_Rarely,Research & Development,27,3,3,16730,No,23,15,Divorced,4,No
+59,Travel_Rarely,Sales,23,5,2,12565,Yes,15,15,Single,1,No
+59,Travel_Rarely,Research & Development,4,4,1,10060,No,29,17,Single,2,Yes
+58,Travel_Frequently,Research & Development,27,5,1,5990,No,33,10,Married,2,No
+25,Travel_Frequently,Human Resources,28,3,2,19573,No,0,6,Single,2,No
+25,Travel_Frequently,Sales,20,4,3,6095,No,23,8,Single,2,No
+22,Travel_Rarely,Research & Development,11,1,4,16549,Yes,23,3,Divorced,3,Yes
+26,Travel_Rarely,Research & Development,26,5,1,11979,No,8,12,Divorced,4,No
+27,Travel_Rarely,Research & Development,11,5,1,7408,No,21,3,Married,4,No
+34,Travel_Rarely,Research & Development,27,4,3,15937,No,11,18,Married,1,No
+48,Travel_Rarely,Research & Development,11,1,3,4833,Yes,16,1,Married,3,Yes
+52,Travel_Rarely,Sales,2,1,1,7285,Yes,24,8,Divorced,1,No
+49,Travel_Rarely,Research & Development,17,4,3,11589,Yes,27,11,Single,1,No
+58,Non-Travel,Research & Development,9,2,4,16708,No,14,1,Divorced,4,Yes
+46,Travel_Rarely,Research & Development,28,5,1,16116,Yes,29,5,Divorced,3,Yes
+55,Travel_Rarely,Research & Development,28,5,4,9645,Yes,26,4,Single,2,No
+48,Travel_Rarely,Research & Development,2,3,4,14018,No,21,4,Single,4,Yes
+57,Travel_Frequently,Sales,29,4,3,12889,Yes,9,19,Married,3,No
+52,Travel_Rarely,Human Resources,24,3,4,6777,No,30,4,Single,3,No
+56,Travel_Rarely,Research & Development,15,3,3,17994,No,26,3,Single,4,No
+46,Travel_Rarely,Research & Development,16,1,2,4735,No,11,8,Single,4,Yes
+52,Travel_Rarely,Sales,25,5,3,15611,No,30,9,Single,1,No
+23,Travel_Rarely,Research & Development,4,3,4,8368,No,31,15,Married,1,No
+41,Travel_Frequently,Research & Development,8,1,2,19205,No,31,9,Married,1,No
+21,Travel_Rarely,Research & Development,9,4,3,2162,Yes,34,9,Single,2,No
+29,Travel_Rarely,Research & Development,26,3,4,9777,Yes,20,18,Single,4,Yes
+24,Travel_Rarely,Research & Development,26,5,1,16849,Yes,9,9,Married,3,No
+29,Travel_Rarely,Research & Development,5,3,1,5535,No,15,5,Married,4,No
+52,Travel_Rarely,Sales,16,4,3,15403,No,6,16,Single,3,No
+57,Travel_Rarely,Research & Development,13,3,3,16516,No,3,4,Divorced,2,No
+32,Travel_Rarely,Research & Development,7,5,1,9959,No,26,5,Married,4,No
+50,Travel_Rarely,Research & Development,26,1,4,5933,Yes,24,14,Married,3,No
+55,Travel_Rarely,Research & Development,20,5,4,5385,No,30,18,Married,3,No
+43,Travel_Rarely,Sales,17,1,4,2922,No,10,17,Single,1,No
+34,Travel_Rarely,Sales,3,2,3,12367,Yes,19,3,Single,2,No
+48,Travel_Frequently,Research & Development,5,5,2,15737,No,35,7,Married,4,No
+27,Travel_Rarely,Research & Development,19,5,2,2564,Yes,16,15,Single,1,Yes
+24,Travel_Rarely,Research & Development,12,4,2,12789,No,10,18,Single,2,Yes
+48,Travel_Frequently,Research & Development,29,3,2,4500,No,29,19,Married,1,Yes
+23,Travel_Rarely,Research & Development,27,1,2,8881,Yes,34,2,Single,4,No
+31,Travel_Frequently,Human Resources,7,1,3,5636,No,37,9,Divorced,3,No
+21,Travel_Rarely,Research & Development,28,4,3,2223,No,21,1,Single,4,No
+46,Non-Travel,Research & Development,9,4,2,8297,No,26,3,Single,2,No
+50,Travel_Rarely,Research & Development,28,3,3,16895,No,36,5,Married,4,Yes
+55,Travel_Rarely,Research & Development,6,3,3,2350,Yes,34,10,Married,2,No
+55,Travel_Rarely,Sales,29,5,2,6732,No,3,13,Divorced,1,Yes
+45,Non-Travel,Research & Development,26,2,4,3017,No,15,15,Single,2,Yes
+46,Travel_Frequently,Research & Development,17,3,3,17229,No,15,18,Divorced,3,No
+24,Travel_Rarely,Research & Development,16,4,4,9170,Yes,20,1,Divorced,3,No
+39,Travel_Rarely,Research & Development,23,3,3,15303,No,25,16,Married,3,No
+30,Non-Travel,Research & Development,3,1,3,8207,No,35,8,Single,1,No
+29,Travel_Rarely,Research & Development,21,2,2,14316,Yes,18,16,Married,2,No
+59,Travel_Frequently,Sales,26,5,3,4419,No,16,14,Divorced,1,No
+57,Travel_Frequently,Human Resources,4,1,1,8240,Yes,25,6,Divorced,4,No
+25,Travel_Rarely,Research & Development,10,1,1,3893,No,21,18,Married,4,Yes
+27,Travel_Rarely,Research & Development,5,2,2,15753,Yes,27,2,Married,4,No
+42,Travel_Rarely,Research & Development,21,5,4,7322,No,0,0,Married,4,No
+45,Travel_Rarely,Sales,22,4,4,13232,No,35,3,Married,3,No
+31,Travel_Frequently,Research & Development,10,5,4,19509,No,36,17,Married,2,No
+45,Travel_Rarely,Research & Development,12,3,1,5117,No,1,7,Divorced,3,Yes
+32,Travel_Frequently,Research & Development,10,1,4,6161,No,16,18,Married,2,No
+59,Travel_Rarely,Human Resources,29,3,4,17523,No,39,5,Single,2,No
+37,Non-Travel,Research & Development,13,4,2,6042,Yes,37,0,Divorced,1,Yes
+44,Travel_Rarely,Sales,11,3,4,6433,Yes,20,7,Divorced,4,No
+52,Travel_Rarely,Research & Development,22,5,1,16016,No,8,0,Single,2,Yes
+59,Travel_Rarely,Research & Development,16,3,1,4658,Yes,12,18,Single,4,Yes
+31,Travel_Frequently,Sales,8,4,1,12910,No,10,10,Divorced,4,No
+55,Travel_Rarely,Sales,8,4,2,4944,No,15,14,Married,4,No
+23,Travel_Frequently,Sales,27,4,2,9210,Yes,15,10,Divorced,3,Yes
+24,Travel_Rarely,Sales,25,5,3,10787,No,1,18,Divorced,4,No
+56,Travel_Rarely,Research & Development,8,4,4,3986,No,7,9,Single,2,Yes
+27,Travel_Rarely,Research & Development,13,1,2,12942,No,12,11,Divorced,3,No
+47,Travel_Rarely,Research & Development,27,4,1,19458,No,16,0,Married,4,Yes
+50,Travel_Rarely,Research & Development,2,3,1,14161,No,38,6,Single,1,No
+28,Non-Travel,Research & Development,12,3,2,5007,Yes,23,16,Divorced,4,No
+48,Non-Travel,Human Resources,10,3,2,2969,No,2,9,Divorced,4,No
